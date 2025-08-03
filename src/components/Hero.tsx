@@ -14,7 +14,7 @@ export default function Hero() {
           transition={{ duration: 0.8 }}
           className="text-4xl md:text-6xl font-extrabold leading-snug"
         >
-          Hi, I'm Pavan.
+           Hi, I&apos;m Pavan.
           <br />
           I craft stunning, fast, out-of-the-box websites.
         </motion.h1>
